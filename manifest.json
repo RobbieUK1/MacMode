@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.robbieuk1.macmode",
+  "name": "MacMode",
+  "version": "0.1.0",
+  "author": "RobbieUK1",
+  "license": "MIT",
+  "description": "Floating card workspaces with a theme-aware glass dock and window controls for Omarchy.",
+  "kinds": [
+    "service",
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "service": "plugin/Service.qml",
+    "barWidget": "plugin/Widget.qml"
+  },
+  "barWidget": {
+    "displayName": "MacMode",
+    "category": "Appearance",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

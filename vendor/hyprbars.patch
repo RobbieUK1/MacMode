@@ -1,0 +1,18 @@
+diff --git i/hyprbars/barDeco.cpp w/hyprbars/barDeco.cpp
+index c27653d..34abeff 100644
+--- i/hyprbars/barDeco.cpp
++++ w/hyprbars/barDeco.cpp
+@@ -286,7 +286,12 @@ bool CHyprBar::doButtonPress(Config::INTEGER barPadding, Config::INTEGER barButt
+ 
+         if (VECINRECT(COORDS, currentPos.x, currentPos.y, currentPos.x + b.size + barButtonPadding, currentPos.y + b.size)) {
+             // hit on close
+-            g_pKeybindManager->m_dispatchers["exec"](b.cmd);
++            // Capture the clicked window before spawning an asynchronous action.
++            std::string command = b.cmd;
++            const std::string token = "{window_address}";
++            if (const auto pos = command.find(token); pos != std::string::npos)
++                command.replace(pos, token.size(), std::format("0x{:x}", reinterpret_cast<uintptr_t>(m_pWindow.lock().get())));
++            g_pKeybindManager->m_dispatchers["exec"](command);
+             return true;
+         }
+ 

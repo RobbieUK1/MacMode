@@ -1,0 +1,12 @@
+{
+  "source": "https://github.com/hyprwm/hyprland-plugins",
+  "commit": "7644cecdb947060682891a0db2a0cdc5c0b9e704",
+  "release": "v0.56.0",
+  "hyprland_commit": "efb50993780079460b0cbed1363e2166a2de1d9f",
+  "hyprland_version": "0.56.2",
+  "sha256": "5a28ee9fc1f53c502f52926877166b7d66878a185c6b69a2ed8a41ff004d42ef",
+  "patch": "vendor/hyprbars.patch",
+  "license": "vendor/hyprbars-LICENSE",
+  "architecture": "x86_64",
+  "abi_hash": "efb50993780079460b0cbed1363e2166a2de1d9f_aq_0.15_hu_0.14_hg_0.5_hc_0.1_hlg_0.6"
+}

@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+backups/
+install-state.json
+disabled
+app/pins.json
+app/buttons-disabled
+*.macmode-new
+.DS_Store
