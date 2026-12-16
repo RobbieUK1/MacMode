@@ -1,5 +1,11 @@
 # MacMode
 
+## ⚡ One-line install
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/RobbieUK1/MacMode/main/install.sh | bash
+```
+
 **A floating desktop with a glass app dock for Omarchy.**
 
 MacMode adds a third layout to **Super+L**: tiling → scrolling → floating cards.
